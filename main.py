@@ -1,8 +1,8 @@
 from sys import stderr
 from repair_system import RepairSystem
-from constants import MENU
 
-def main() -> None:
+
+def main():
     repair_system = RepairSystem()
     actions = {
         1: repair_system.customers,
@@ -11,11 +11,20 @@ def main() -> None:
         4: repair_system.spare_parts,
         5: repair_system.service,
         6: repair_system.analytics,
+        7: repair_system.reports,
     }
     while True:
         try:
-            choice = int(input(MENU).strip())
-            if choice == 7:
+            choice = int(input("""1. Customers
+2. Devices
+3. Technicians
+4. Spare Parts
+5. Service Requests & Billing
+6. Analytics
+7. Reports
+8. Exit
+Choice: """).strip())
+            if choice == 8:
                 break
             action = actions.get(choice)
             if action:
