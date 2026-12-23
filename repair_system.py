@@ -95,7 +95,7 @@ class RepairSystem:
             with path.open("w", newline="", encoding="utf-8") as f:
                 writer = DictWriter(f, fields)
                 writer.writeheader()
-                writer.writerows(store.values())
+                writer.writerows(store.values()) # pyright: ignore[reportArgumentType]
         with self.STATUS_PATH.open("w", encoding="utf-8") as f:
             json.dump(self.status_file, f, indent=2)
 
