@@ -17,7 +17,7 @@ def load_data(verbose=False):
     bookings.clear()
     payments.clear()
     try:
-        with open(PACKAGES_FILE, newline="", encoding="utf-8") as f:
+        with open(PACKAGES_FILE, newline="", encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 packages[r["id"]] = {
                     "destination": r["destination"],
@@ -28,7 +28,7 @@ def load_data(verbose=False):
     except (FileNotFoundError, KeyError, ValueError):
         pass
     try:
-        with open(BOOKINGS_FILE, encoding="utf-8") as f:
+        with open(BOOKINGS_FILE, encoding="utf-8-sig") as f:
             data = json.load(f)
             customers.update(data.get("customers", {}))
             bookings.update(data.get("bookings", {}))
