@@ -40,12 +40,12 @@ def load_data(verbose=False):
 
 
 def save_data():
-    with open(PACKAGES_FILE, "w", newline="", encoding="utf-8") as f:
+    with open(PACKAGES_FILE, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=["id", "destination", "duration", "price", "seats"])
         w.writeheader()
         for pid, p in packages.items():
             w.writerow({"id": pid, **p})
-    with open(BOOKINGS_FILE, "w", encoding="utf-8") as f:
+    with open(BOOKINGS_FILE, "w", encoding="utf-8-sig") as f:
         json.dump({"customers": customers, "bookings": bookings, "payments": payments}, f, indent=2)
 
 
