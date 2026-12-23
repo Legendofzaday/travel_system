@@ -1,0 +1,213 @@
+{
+  "customers": {
+    "C001": {
+      "name": "Aarav Sharma",
+      "contact": "9876543210"
+    },
+    "C002": {
+      "name": "Priya Nair",
+      "contact": "9845012345"
+    },
+    "C003": {
+      "name": "Rohan Verma",
+      "contact": "9900112233"
+    },
+    "C004": {
+      "name": "Sneha Iyer",
+      "contact": "9741234567"
+    },
+    "C005": {
+      "name": "Vikram Reddy",
+      "contact": "9611223344"
+    },
+    "C006": {
+      "name": "Meera Kulkarni",
+      "contact": "9535098765"
+    }
+  },
+  "bookings": {
+    "B001": {
+      "customer": "C001",
+      "package": "P001",
+      "destination": "Goa",
+      "travellers": 2,
+      "cost": 30000.0,
+      "date": "2026-10-08",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B002": {
+      "customer": "C002",
+      "package": "P002",
+      "destination": "Manali",
+      "travellers": 4,
+      "cost": 74000.0,
+      "date": "2026-10-14",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B003": {
+      "customer": "C003",
+      "package": "P001",
+      "destination": "Goa",
+      "travellers": 3,
+      "cost": 45000.0,
+      "date": "2026-10-22",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B004": {
+      "customer": "C001",
+      "package": "P005",
+      "destination": "Bali",
+      "travellers": 2,
+      "cost": 110000.0,
+      "date": "2026-11-05",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B005": {
+      "customer": "C004",
+      "package": "P003",
+      "destination": "Kerala",
+      "travellers": 2,
+      "cost": 48000.0,
+      "date": "2026-11-12",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B006": {
+      "customer": "C005",
+      "package": "P004",
+      "destination": "Jaipur",
+      "travellers": 3,
+      "cost": 34500.0,
+      "date": "2026-11-18",
+      "status": "Cancelled",
+      "payment_status": "Refunded"
+    },
+    "B007": {
+      "customer": "C002",
+      "package": "P001",
+      "destination": "Goa",
+      "travellers": 2,
+      "cost": 30000.0,
+      "date": "2026-12-03",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B008": {
+      "customer": "C001",
+      "package": "P002",
+      "destination": "Manali",
+      "travellers": 2,
+      "cost": 37000.0,
+      "date": "2026-12-10",
+      "status": "Confirmed",
+      "payment_status": "Paid"
+    },
+    "B009": {
+      "customer": "C003",
+      "package": "P006",
+      "destination": "Dubai",
+      "travellers": 2,
+      "cost": 124000.0,
+      "date": "2026-12-16",
+      "status": "Confirmed",
+      "payment_status": "Pending"
+    },
+    "B010": {
+      "customer": "C004",
+      "package": "P003",
+      "destination": "Kerala",
+      "travellers": 1,
+      "cost": 24000.0,
+      "date": "2026-12-19",
+      "status": "Cancelled",
+      "payment_status": "Cancelled"
+    }
+  },
+  "payments": [
+    {
+      "payment_id": "PAY-001",
+      "booking": "B001",
+      "customer": "C001",
+      "amount": 30000.0,
+      "method": "UPI",
+      "date": "2026-10-08",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-002",
+      "booking": "B002",
+      "customer": "C002",
+      "amount": 74000.0,
+      "method": "Card",
+      "date": "2026-10-14",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-003",
+      "booking": "B003",
+      "customer": "C003",
+      "amount": 45000.0,
+      "method": "Bank Transfer",
+      "date": "2026-10-22",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-004",
+      "booking": "B004",
+      "customer": "C001",
+      "amount": 110000.0,
+      "method": "Card",
+      "date": "2026-11-05",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-005",
+      "booking": "B005",
+      "customer": "C004",
+      "amount": 48000.0,
+      "method": "UPI",
+      "date": "2026-11-12",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-006",
+      "booking": "B006",
+      "customer": "C005",
+      "amount": 34500.0,
+      "method": "Cash",
+      "date": "2026-11-18",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-007",
+      "booking": "B006",
+      "customer": "C005",
+      "amount": 34500.0,
+      "method": "Refund",
+      "date": "2026-11-20",
+      "status": "Refunded"
+    },
+    {
+      "payment_id": "PAY-008",
+      "booking": "B007",
+      "customer": "C002",
+      "amount": 30000.0,
+      "method": "UPI",
+      "date": "2026-12-03",
+      "status": "Paid"
+    },
+    {
+      "payment_id": "PAY-009",
+      "booking": "B008",
+      "customer": "C001",
+      "amount": 37000.0,
+      "method": "Card",
+      "date": "2026-12-10",
+      "status": "Paid"
+    }
+  ]
+}

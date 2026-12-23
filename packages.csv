@@ -1,0 +1,8 @@
+id,destination,duration,price,seats
+P001,Goa,4,15000.0,12
+P002,Manali,5,18500.0,3
+P003,Kerala,6,24000.0,8
+P004,Jaipur,3,11500.0,15
+P005,Bali,6,55000.0,2
+P006,Dubai,5,62000.0,4
+P007,Ladakh,7,32000.0,10
