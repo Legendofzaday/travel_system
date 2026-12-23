@@ -1,30 +1,26 @@
 from sys import stderr
-from repair_system import RepairSystem
+from travel_system import TravelSystem
 
 
 def main():
-    repair_system = RepairSystem()
+    travel_system = TravelSystem()
     actions = {
-        1: repair_system.customers,
-        2: repair_system.devices,
-        3: repair_system.technicians,
-        4: repair_system.spare_parts,
-        5: repair_system.service,
-        6: repair_system.analytics,
-        7: repair_system.reports,
+        1: travel_system.customers,
+        2: travel_system.packages,
+        3: travel_system.bookings,
+        4: travel_system.analytics,
+        5: travel_system.reports,
     }
     while True:
         try:
             choice = int(input("""1. Customers
-2. Devices
-3. Technicians
-4. Spare Parts
-5. Service Requests & Billing
-6. Analytics
-7. Reports
-8. Exit
+2. Travel Packages
+3. Bookings & Payments
+4. Tourism Analytics
+5. Reports
+6. Exit
 Choice: """).strip())
-            if choice == 8:
+            if choice == 6:
                 break
             action = actions.get(choice)
             if action:
